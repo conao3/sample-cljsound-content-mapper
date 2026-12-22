@@ -1,0 +1,16 @@
+{
+  "name": "sample-cljsound-content-mapper",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "dependencies": {
+    "react": "19.2.9",
+    "react-aria-components": "1.23.0",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "shadow-cljs": "3.7.1",
+    "typescript": "7.1.2"
+  }
+}

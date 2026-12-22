@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - shadow-cljs@3.7.1

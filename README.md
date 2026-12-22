@@ -55,20 +55,25 @@ examples/broken.cljs(16,26): error TS2551: Property 'selectedTxt' does not exist
 
 ## Add it to an existing ClojureScript project
 
-You need TypeScript 7.1 or later and `@types/react` in your dev dependencies (`pnpm add -D typescript @types/react`). Then add 3 things:
-
-1. **`tsconfig.json`**: copy [tsconfig.json](tsconfig.json) and point `include` at your sources. This is the part that connects `tsc` to ClojureScript:
-
-   ```json
-   "contentMappers": [{ "package": "./cljsound-content-mapper", "options": { "jsGlobals": true } }],
-   "include": ["src/**/*.cljs"]
-   ```
-
-2. **The mapper package**: copy the [cljsound-content-mapper](cljsound-content-mapper) directory (2 small files) next to `tsconfig.json`.
-3. **`cljsound`**: put the binary on `PATH`, or set `CLJSOUND_CLI` to its location. This repository pins it in [flake.nix](flake.nix). The content mapper is newer than the 0.3.0 release, so build it from `master`:
+1. **Install `cljsound`** (`v0.4.0` or later) on `PATH` (or set `CLJSOUND_CLI`):
 
    ```sh
-   cargo install --git https://github.com/conao3/rust-cljsound --locked
+   cargo install cljsound --locked
+   ```
+
+   Prebuilt binaries are also available on [GitHub Releases](https://github.com/conao3/rust-cljsound/releases), and this repository pins it in [flake.nix](flake.nix).
+
+2. **Install the dev dependencies** (TypeScript 7.1+, `@types/react`, and `cljsound-content-mapper`):
+
+   ```sh
+   pnpm add -D typescript @types/react cljsound-content-mapper
+   ```
+
+3. **Add `tsconfig.json`**: copy [tsconfig.json](tsconfig.json) and point `include` at your sources:
+
+   ```json
+   "contentMappers": [{ "package": "cljsound-content-mapper", "options": { "jsGlobals": true } }],
+   "include": ["src/**/*.cljs"]
    ```
 
 Run the check:

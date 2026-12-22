@@ -453,17 +453,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797904371,
-        "narHash": "sha256-f8CiMYKMBc018abuj4vMhQABPAqIgT5ci4wA2wSFNuE=",
+        "lastModified": 1797912961,
+        "narHash": "sha256-56caLFQbVVAlm4DFeZfBY3rTI7/3BpdSrbX8ChlibGg=",
         "owner": "conao3",
         "repo": "rust-cljsound",
-        "rev": "5f6ab02da9245c10952dc03e4cf709703d230f0c",
+        "rev": "cdf38f51acf80cbc89c2b6f329986e422cfdcdac",
         "type": "github"
       },
       "original": {
         "owner": "conao3",
+        "ref": "v0.4.0",
         "repo": "rust-cljsound",
-        "rev": "5f6ab02da9245c10952dc03e4cf709703d230f0c",
         "type": "github"
       }
     },

@@ -12,6 +12,6 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "contentMappers": [{ "package": "./cljsound-content-mapper", "options": { "jsGlobals": true } }],
+  "contentMappers": [{ "package": "cljsound-content-mapper", "options": { "jsGlobals": true } }],
   "include": ["src/**/*.cljs"]
 }

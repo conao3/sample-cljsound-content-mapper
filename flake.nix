@@ -9,7 +9,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     rust-cljsound = {
-      url = "github:conao3/rust-cljsound/5f6ab02da9245c10952dc03e4cf709703d230f0c";
+      url = "github:conao3/rust-cljsound/v0.4.0";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.treefmt-nix.follows = "treefmt-nix";

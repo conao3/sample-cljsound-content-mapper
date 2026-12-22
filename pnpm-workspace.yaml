@@ -1,2 +1,3 @@
 minimumReleaseAgeExclude:
+  - cljsound-content-mapper@0.4.0
   - shadow-cljs@3.7.1

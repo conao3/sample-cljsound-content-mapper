@@ -2,6 +2,8 @@
 
 Type-check the npm and Reagent interop in your ClojureScript with `tsc`, against the `.d.ts` files you already have in `node_modules`.
 
+![Inline TypeScript and clojure-lsp diagnostics on a ClojureScript file in Emacs](docs/emacs-diagnostics.png)
+
 ## The problem
 
 [examples/broken.cljs](examples/broken.cljs) contains 4 bugs in its [React Aria Components](https://react-spectrum.adobe.com/react-aria/) calls:

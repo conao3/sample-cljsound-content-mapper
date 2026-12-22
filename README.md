@@ -55,7 +55,7 @@ examples/broken.cljs(16,26): error TS2551: Property 'selectedTxt' does not exist
 
 ## Add it to an existing ClojureScript project
 
-1. **Install `cljsound`** (`v0.4.0` or later) on `PATH` (or set `CLJSOUND_CLI`):
+1. **Install `cljsound`** (`v0.5.0` or later) on `PATH` (or set `CLJSOUND_CLI`):
 
    ```sh
    cargo install cljsound --locked

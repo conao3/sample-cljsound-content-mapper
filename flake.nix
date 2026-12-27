@@ -33,7 +33,7 @@
           packages.default = cljsound;
           devShells.default = pkgs.mkShell {
             packages = with pkgs; [
-              cljsound
+              (inputs.rust-cljsound.packages.${system}.default.overrideAttrs { doCheck = false; })
               clj-kondo
               clojure
               gnumake

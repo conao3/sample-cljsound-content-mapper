@@ -1,10 +1,12 @@
-# sample-cljsound-content-mapper
-
-Type-check the npm and Reagent interop in your ClojureScript with `tsc`, against the `.d.ts` files you already have in `node_modules`.
-
-![Inline TypeScript and clojure-lsp diagnostics on a ClojureScript file in Emacs](docs/emacs-diagnostics.png)
+<p align="center"><img src="docs/assets/banner.png" alt="sample-cljsound-content-mapper: Type-check ClojureScript Reagent props and npm interop with tsc" width="880"></p>
+<p align="center"><strong>Type-check ClojureScript Reagent props and npm interop with tsc</strong></p>
+<p align="center"><a href="https://github.com/conao3/sample-cljsound-content-mapper/actions/workflows/ci.yml"><img src="https://github.com/conao3/sample-cljsound-content-mapper/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/sample-cljsound-content-mapper" alt="License: Apache-2.0"></a> <a href="https://github.com/conao3/sample-cljsound-content-mapper/stargazers"><img src="https://img.shields.io/github/stars/conao3/sample-cljsound-content-mapper?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#quick-start">Quick start</a> | <a href="#concrete-diagnostics">Diagnostics</a> | <a href="#capabilities">Capabilities</a> | <a href="#license">License</a></p>
+<h1>sample-cljsound-content-mapper</h1>
 
 ClojureScript compiles JavaScript and Reagent component interop without checking npm package `.d.ts` definitions, so misspelled props, mismatched attribute types, and invalid React component calls surface only at runtime. This sample project pairs TypeScript 7.1 (`tsc --runExternalCode`) with `cljsound content-mapper` so `tsc` checks `.cljs` files directly against the type declarations installed in `node_modules`.
+
+![Inline TypeScript and clojure-lsp diagnostics on a ClojureScript file in Emacs](docs/emacs-diagnostics.png)
 
 ## Quick Start
 
